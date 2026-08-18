@@ -1,0 +1,208 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter', sans-serif;
+    color: #0f172a;
+}
+
+/* -----------------Everything Obeys Body in Terms of Layout ----------------*/
+
+body {
+    font-size: 0.9rem;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background: rgba(248, 243, 247, 0);
+}
+
+button {
+    cursor: pointer;
+}
+
+/* -----------------Header Section ----------------*/
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.5rem; 
+    gap: 1rem;
+} 
+
+.nav-container {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.text-link,
+footer a {
+    text-decoration: none;
+    color: black;
+}
+
+.text-link:hover,
+footer a:hover {
+    text-decoration: underline;
+}
+
+.nav-container-second .text-link {
+    display: none;
+}
+
+.icon-link {
+    font-size: 1rem;
+    color:inherit;
+    background: rgb(238, 194, 201);
+    width: 30px;
+    aspect-ratio: 1/1;
+    overflow: hidden;
+    border-radius: 100%;
+    display:grid;
+    place-items: center;
+}
+
+.icon-link:hover {
+    background: rgb(209, 234, 242);
+}
+
+.img-button {
+    background: none;
+    border: none;
+}
+
+.img-button img {
+    width: 50px;
+    aspect-ratio: 1/1;
+    border-radius: 100%;
+    overflow: hidden;
+}
+
+/* -----------------Main Section ----------------*/
+
+main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    padding: 10rem;
+}
+
+.title-text {
+    font-size: 4rem;
+    font-family: 'Roboto', inter, sans-serif;
+    
+}
+
+.input-bar {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    width: 100%;
+    max-width: 600px;
+    border: 2px solid rgb(238, 194, 201);
+    padding: 0.5rem;
+    border-radius: 0.7rem;
+}
+
+.input-bar input {
+    flex: 1;
+    border: none;
+    outline: none;
+    width: 100%;
+}
+
+.input-bar:hover,
+.input-bar:focus-within {
+    box-shadow: 0px 0px 5px 3px rgb(209, 234, 242) ;
+}
+
+.input-bar div {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.input-icon {
+    background:transparent;
+    border:none;
+}
+
+.input-icon:hover {
+    color:rgb(209, 234, 242);
+}
+
+.button-grid {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 0.1rem;
+}
+
+.button-grid button {
+    padding: 0.5rem 1rem;
+    border-radius: 0.7rem;
+    border: 2px solid transparent;
+    background: rgb(238, 194, 201);
+}
+
+.button-grid button:hover {
+    background: rgb(209, 234, 242);
+}
+
+.question-text {
+    font-size: 0.85rem;
+}
+
+.water-link {
+    color: rgb(238, 194, 201);
+    text-decoration: none;
+    font-size: 1.2rem;
+}
+
+.water-link:hover {
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+footer {
+    background: rgb(232, 237, 241);
+    font-size: 0.7rem;
+}
+
+footer > div {
+    padding: 1rem;
+}
+
+.footer-grid {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    gap: 2rem;
+}
+
+.footer-links {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+@media (min-width: 640px) {
+    footer {
+        font-size: 0.8rem;
+    }
+
+    .footer-grid {
+        display: flex;
+        gap: 1rem;
+        flex-direction: row;
+    }
+
+    .nav-container-second .text-link {
+        display: block;
+    }
+}
